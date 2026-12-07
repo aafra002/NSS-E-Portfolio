@@ -50,6 +50,3 @@ The supplied notes describe a yara-python build failure on Windows. The notebook
 
 ## Reflection
 As an aspiring software developer, I want to understand how integrity checks and static inspection can help protect applications. Hashes identify exact file contents, while strings, imports and rules provide clues that require interpretation. False positives and missed detections show why multiple defensive methods are important. This links to the signature and behavioural detection exercises in Week 4.
-
-## Evidence
-Run the notebook and capture your own hash output, strings, PE imports, rule matches and final triage report.
