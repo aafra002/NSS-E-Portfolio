@@ -36,6 +36,3 @@ The supplied lab notes describe `PortScannerError: nmap program was not found in
 
 ## Reflection
 As a final-year Computer Science student aiming for software development roles, I want to understand how applications expose information and services. Header checks connect directly to Week 5, while local port discovery relates to Week 4 network monitoring. An open port does not automatically mean a vulnerability, and missing headers require context. These tools complement code review and defensive testing rather than replacing them.
-
-## Evidence
-Run the notebook in your own environment and record the actual outputs. No live reconnaissance, HTTP checks or Nmap results are claimed here.
