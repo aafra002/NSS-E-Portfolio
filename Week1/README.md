@@ -45,7 +45,8 @@ All outputs are saved in the notebook.
 
 ## Week 1 Quiz
 
-<img width="442" height="260" alt="image" src="https://github.com/user-attachments/assets/6811afec-7c4f-43d3-b95c-0fa346a04489" />
+<img width="302" height="444" alt="week 1" src="https://github.com/user-attachments/assets/571cf683-c922-4832-9775-b0955484e185" />
+
 
 ## Reflection
 
