@@ -7,7 +7,7 @@ My aim this week was to develop a better understanding of how authentication and
 As an aspiring software developer, I want to understand how to protect user accounts rather than simply build a login interface.
 
 ## What I Did
-The six lab sections are documented in [`Week03_Authentication.ipynb`](Week03_Authentication.ipynb), where the corresponding outputs can be recorded.
+The six lab sections are documented in [Authentication Notebook](Authentication.ipynb), where the corresponding outputs can be recorded.
 
 | Section | What I built |
 |---|---|
