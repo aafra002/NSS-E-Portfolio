@@ -9,7 +9,7 @@ My aim is to understand how file inspection can support secure software developm
 The notebook reads the sample rather than executing it. Use a trusted download and keep unknown binaries in an appropriate isolated environment.
 
 ## What I Did
-The five exercises are in [Week08_Static_Malware_Analysis.ipynb](Week08_Static_Malware_Analysis.ipynb).
+The five exercises are in Week 8/Static_Malware_Analysiswk8.ipynb.
 
 | Section | Purpose |
 |---|---|
